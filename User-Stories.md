@@ -69,10 +69,25 @@ Acceptance Criteria:
 * Calendar will display which dates are taken already with bookings
 
 Acceptance Criteria:
-* user will not be able to book dates that are shown as already booked
+* User will not be able to book dates that are shown as already booked
+* Will be able to view bookings on user profile page
 
 ### Edit Bookings
-* 
+* As a logged in user you can edit booking dates for specific car bookings
+
+Acceptance Criteria:
+* There's an edit button that will allow to edit the bookings
+* You can only edit bookings that the user itself created
+* Will not be able to edit bookings over dates that have already been taken
+
+### Deleting Bookings
+* As a logged in user you can delete booking dates for specific car bookings
+
+Acceptance Criteria:
+* There will be a delete button that will allow users to delete bookings
+* Deleted bookings will free up calendar time
+* Deleted bookings will no longer show up on user profile
+
 
 
 
