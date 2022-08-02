@@ -41,6 +41,7 @@ Acceptance Criteria:
 * As a registered user, you can delete a car post:
     * Deleting a car post will remove it from the site
     * Button to delete the car post
+    * Deleting a car post will cascade delete the bookings associated
 
 Acceptance Criteria:
 * Upon deleting the information the user should be redirected to the home page
@@ -67,6 +68,7 @@ Acceptance Criteria:
 
 ## Read Bookings
 * Calendar will display which dates are taken already with bookings
+* User profile will also list all bookings associated with the user
 
 Acceptance Criteria:
 * User will not be able to book dates that are shown as already booked
